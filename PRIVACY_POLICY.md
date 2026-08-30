@@ -1,91 +1,51 @@
-# Privacy Policy
+# Simple Pattern Privacy Policy
 
-**Simple Pattern**
-**Last Updated: March 13, 2026**
+**Last updated: August 30, 2026**
 
-## Introduction
+This policy covers the Simple Pattern iOS and Android apps. Core patterns, presets, vault media, preferences, session history, and motion or audio-reactive processing stay on the device unless you deliberately start Android's optional Remote Control feature.
 
-Simple Pattern ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your information when you use the Simple Pattern mobile application ("App").
+## Local app data
 
-By using Simple Pattern, you agree to the collection and use of information in accordance with this policy.
+- Motion-sensor values and microphone sound levels are processed in real time for reactive haptics. The apps do not upload raw motion samples or microphone recordings.
+- Custom patterns, session history, preferences, and imported vault media are stored in each platform's app-private storage.
+- No account is required. We do not collect precise GPS location, health records, facial data, or your contacts.
+- You can delete local content in the app. Uninstalling removes app-private storage, subject to platform backup settings.
 
-## Information We Collect
+## Purchases
 
-### Information You Provide
+The iOS edition uses the **Apple App Store** for subscriptions and purchases. The Android edition uses **Google Play Billing**. Apple or Google processes the payment information; Simple Pattern does not receive or store your full payment-card details.
 
-- **Subscription Information:** When you subscribe to Simple Pattern Pro, payment is processed securely through Apple's App Store. We do not collect, store, or have access to your payment details, credit card numbers, or Apple ID credentials.
+- [Apple Privacy Policy](https://www.apple.com/legal/privacy/)
+- [Google Payments Privacy Notice](https://payments.google.com/payments/apis-secure/get_legal_document?ldo=0&ldt=privacynotice)
 
-### Automatically Collected Information
+## Android advertising and consent
 
-- **Device Motion Data:** The App uses your device's accelerometer and gyroscope to enable motion-reactive haptic patterns. This data is processed locally on your device in real time and is never transmitted, stored, or shared.
+The Android free tier includes **Google Mobile Ads**. Google's SDK automatically collects and shares IP address (used to estimate general location), app interactions, diagnostic information, and device or account identifiers for advertising, analytics, and fraud-prevention purposes. Data is encrypted in transit. See [Google's Privacy Policy](https://policies.google.com/privacy).
 
-- **Audio Data:** When you use the audio-reactive mode, the App accesses your device's microphone to analyze sound levels in real time. Audio data is processed entirely on your device, is never recorded, and is never transmitted to any server.
+Google's **User Messaging Platform** requests advertising consent where required. When Google requires a persistent control, open Android Settings inside Simple Pattern and select **Privacy choices** to review or change your advertising consent. The iOS edition described by this policy does not include Google Mobile Ads.
 
-- **Session Data:** The App may store anonymous session history (duration, mode used) locally on your device to provide personalized recommendations. This data never leaves your device.
+The Android release does not include Firebase Analytics.
 
-### Information We Do NOT Collect
+## Android optional encrypted remote control
 
-- We do **not** collect personal identification information (name, email, phone number)
-- We do **not** collect location data
-- We do **not** collect health or medical data
-- We do **not** use analytics or tracking SDKs
-- We do **not** collect browsing history or usage patterns outside the App
-- We do **not** use cookies or similar tracking technologies
-- We do **not** collect or process facial data or biometric information
+Remote Control is optional and connects only when you create or join a session. The Android app connects to the Simple Pattern relay at `wss://simplepattern.learn-music-free.com/ws`. The relay processes a short-lived room code, connection timestamps, public-key material, encrypted relay payloads, and the connection IP address used for rate limiting and service security.
 
-## Media Vault
+Commands are encrypted between paired devices before relay using P-256 key agreement, HKDF-SHA256, and AES-GCM. The relay does not receive plaintext command content. Rooms expire after 30 minutes. Rate-limit metadata is stored only in server memory. The current deployed implementation may keep an inactive IP entry until the process restarts or that address reconnects; a bounded cleanup update is being prepared before Android production rollout.
 
-Simple Pattern includes a private media vault feature where you can import photos and videos from your device's photo library. All imported media is stored locally on your device in the App's sandboxed storage. Media files are:
+## Children
 
-- **Never uploaded** to any server or cloud service
-- **Never shared** with third parties
-- **Never accessed** by us in any way
-- **Encrypted** by iOS at the device level
-- **Deleted** when you remove them from the vault or uninstall the App
+Simple Pattern does not knowingly request personal information from children under 13. The app requires no account or profile.
 
-## Data Storage and Security
+## Your rights and choices
 
-All data generated by Simple Pattern is stored locally on your device. We do not operate servers that receive, process, or store any user data. Your data is protected by iOS's built-in security features, including:
+Depending on where you live, privacy law may provide rights to access, correct, delete, or restrict personal data. Use the local deletion controls, select **Privacy choices** on Android when available, or contact us.
 
-- App sandboxing
-- Device-level encryption
-- Secure Enclave protection
+## Medical disclaimer
 
-## Third-Party Services
+Simple Pattern is a relaxation and entertainment app, not a medical device. It is not intended for diagnosis, treatment, or therapy.
 
-### Apple App Store
+## Contact
 
-Subscription purchases are processed by Apple. Apple's privacy policy governs how they handle payment information. Please review [Apple's Privacy Policy](https://www.apple.com/legal/privacy/) for details.
+Email: williamjiaminus@gmail.com
 
-### No Other Third Parties
-
-We do not integrate any third-party analytics, advertising, social media, or tracking services.
-
-## Children's Privacy
-
-Simple Pattern does not knowingly collect personal information from children under the age of 13. The App does not require account creation or personal information to use. If you believe a child has provided us with personal information, please contact us so we can take appropriate action.
-
-## Your Rights
-
-Since all data is stored locally on your device, you have full control over your data at all times:
-
-- **Access:** All your data is on your device
-- **Delete:** You can delete session history, vault media, and custom patterns within the App
-- **Complete Removal:** Uninstalling the App removes all associated data from your device
-
-## Medical Disclaimer
-
-Simple Pattern is a relaxation and entertainment application. It is **not** a medical device and is **not** intended for medical diagnosis, treatment, or therapy. The haptic patterns and vibrations produced by the App are generated using your device's built-in haptic engine and are intended for personal relaxation and enjoyment only.
-
-If you have a medical condition, consult a healthcare professional before use. Do not use the App as a substitute for professional medical advice.
-
-## Changes to This Policy
-
-We may update this Privacy Policy from time to time. Any changes will be reflected by updating the "Last Updated" date at the top of this document. We encourage you to review this Privacy Policy periodically.
-
-## Contact Us
-
-If you have any questions about this Privacy Policy, please contact us at:
-
-**Email:** williamjiaminus@gmail.com
-**GitHub:** [https://github.com/williamjiamin/Simple-Pattern](https://github.com/williamjiamin/Simple-Pattern)
+GitHub: [https://github.com/williamjiamin/Simple-Pattern](https://github.com/williamjiamin/Simple-Pattern)
